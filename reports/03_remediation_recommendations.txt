@@ -1,0 +1,57 @@
+CYBERSECURITY HOME LAB PROJECT
+REMEDIATION RECOMMENDATIONS
+
+VULN-001:
+Disable anonymous FTP authentication.
+
+VULN-002:
+Replace plaintext FTP with SFTP or FTPS.
+
+VULN-003:
+Enable and require SMB message signing.
+
+VULN-004:
+Disable obsolete SSH key exchange algorithms.
+
+VULN-005:
+Disable weak SSH encryption algorithms.
+
+VULN-006:
+Replace legacy SSH host key algorithms
+with modern supported alternatives.
+
+VULN-007:
+Verify vsftpd package integrity and replace
+outdated software with a supported release.
+
+VULN-008:
+Upgrade Samba and review security settings.
+
+VULN-009:
+Upgrade OpenSSH to a supported release.
+
+VULN-010:
+Upgrade Apache HTTP Server and verify
+applicable security patches.
+
+VULN-011:
+Disable unnecessary distccd services and
+restrict access to authorized systems.
+
+GENERAL RECOMMENDATIONS
+
+1. Implement network segmentation.
+2. Disable unnecessary network services.
+3. Apply regular security updates.
+4. Enforce strong authentication.
+5. Implement firewall access controls.
+6. Monitor security logs.
+7. Perform regular vulnerability assessments.
+8. Replace unsupported operating systems.
+
+STATUS: Remediation recommendations documented.
+
+NOTE:
+Recommendations are documented for educational
+purposes. Changes have not been applied to the
+intentionally vulnerable target machine.

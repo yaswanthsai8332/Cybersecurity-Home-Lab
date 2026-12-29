@@ -1,0 +1,12 @@
+# Nmap 7.95 scan initiated Tue Dec 29 12:08:57 2026 as: /usr/lib/nmap/nmap -p 22 --script ssh-hostkey -oN /home/kali/CyberLab/testing/evidence/07_ssh_hostkey_validation.txt 192.168.50.20
+Nmap scan report for 192.168.50.20
+Host is up (0.00098s latency).
+
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh-hostkey: 
+|   1024 60:0f:cf:e1:c0:5f:6a:74:d6:90:24:fa:c4:d5:6c:cd (DSA)
+|_  2048 56:56:24:0f:21:1d:de:a7:2b:ae:61:b1:24:3d:e8:f3 (RSA)
+MAC Address: 08:00:27:24:43:99 (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+
+# Nmap done at Tue Dec 29 12:09:10 2026 -- 1 IP address (1 host up) scanned in 13.62 seconds

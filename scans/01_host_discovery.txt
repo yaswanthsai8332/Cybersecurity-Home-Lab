@@ -1,0 +1,7 @@
+# Nmap 7.95 scan initiated Tue Dec 29 11:19:42 2026 as: /usr/lib/nmap/nmap -sn -oN /home/kali/CyberLab/scans/01_host_discovery.txt 192.168.50.0/24
+Nmap scan report for 192.168.50.20
+Host is up (0.0012s latency).
+MAC Address: 08:00:27:24:43:99 (PCS Systemtechnik/Oracle VirtualBox virtual NIC)
+Nmap scan report for 192.168.50.10
+Host is up.
+# Nmap done at Tue Dec 29 11:20:10 2026 -- 256 IP addresses (2 hosts up) scanned in 28.12 seconds

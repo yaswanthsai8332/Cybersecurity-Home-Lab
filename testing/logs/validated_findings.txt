@@ -1,0 +1,81 @@
+CONTROLLED SECURITY TESTING - VALIDATED FINDINGS
+================================================
+
+Target: Metasploitable 2
+Target IP: 192.168.50.20
+Testing System: Kali Linux
+Testing IP: 192.168.50.10
+Network: Isolated CyberLab
+
+FINDING 01
+Service: FTP
+Port: 21
+Issue: Anonymous FTP access
+Status: Confirmed
+Severity: High
+Evidence: 01_anonymous_ftp.txt
+
+FINDING 02
+Service: FTP
+Port: 21
+Issue: Plaintext credential transmission
+Status: Confirmed
+Severity: High
+Evidence: 02_ftp_plaintext.pcap
+Evidence: 03_ftp_plaintext_analysis.txt
+Packets captured: 103
+Packets dropped: 0
+
+FINDING 03
+Service: SMB
+Ports: 139,445
+Issue: Legacy SMBv1 protocol
+Status: Confirmed
+Severity: High
+Evidence: 04_smb_protocols.txt
+
+FINDING 04
+Service: SMB
+Ports: 139,445
+Issue: Message signing disabled
+Status: Confirmed
+Severity: High
+Evidence: 05_smb_security_validation.txt
+
+FINDING 05
+Service: SSH
+Port: 22
+Issue: Legacy key exchange algorithms
+Status: Confirmed
+Severity: Medium
+Evidence: 06_ssh_algorithm_validation.txt
+
+FINDING 06
+Service: SSH
+Port: 22
+Issue: Weak and legacy encryption algorithms
+Status: Confirmed
+Severity: Medium
+Evidence: 06_ssh_algorithm_validation.txt
+
+FINDING 07
+Service: SSH
+Port: 22
+Issue: Legacy host key algorithms
+Status: Confirmed
+Severity: Medium
+Evidence: 07_ssh_hostkey_validation.txt
+
+SUMMARY
+=======
+Total validated findings: 7
+Critical: 0
+High: 4
+Medium: 3
+Low: 0
+
+All testing was conducted in an isolated lab.
+No destructive exploitation was performed.
+Legacy SSH MAC algorithms were also observed.
+Candidate CVEs remain unverified.
+Severity ratings are preliminary, not formal CVSS scores.

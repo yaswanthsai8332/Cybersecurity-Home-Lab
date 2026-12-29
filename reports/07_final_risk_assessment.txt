@@ -1,0 +1,36 @@
+FINAL RISK ASSESSMENT
+=====================
+
+Target: Metasploitable 2
+Target IP: 192.168.50.20
+
+Total register entries: 12
+Confirmed findings: 7
+Unverified CVE candidates: 5
+
+CONFIRMED FINDINGS
+Critical: 0
+High: 4
+Medium: 3
+Low: 0
+
+UNVERIFIED CVE CANDIDATES
+Critical: 2
+High: 1
+Medium: 2
+Low: 0
+
+COMBINED DISTRIBUTION
+Critical: 2
+High: 5
+Medium: 5
+Low: 0
+
+Overall preliminary target risk: HIGH
+
+Severity ratings are qualitative and preliminary.
+Formal CVSS scoring was not performed.
+Unverified candidates require further validation.
+
+This report supersedes the preliminary risk summary
+in 02_risk_assessment.txt.

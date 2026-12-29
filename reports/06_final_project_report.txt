@@ -1,0 +1,294 @@
+==================================================
+          CYBERSECURITY HOME LAB PROJECT
+     NETWORK SECURITY AND VULNERABILITY ASSESSMENT
+               FINAL TECHNICAL REPORT
+==================================================
+
+1. EXECUTIVE SUMMARY
+--------------------
+
+This project demonstrates a practical cybersecurity
+assessment conducted within an isolated virtual lab.
+
+Kali Linux was used as the security testing machine
+and Metasploitable 2 as the intentionally vulnerable
+target system.
+
+The assessment identified 30 open TCP ports, validated
+seven security configuration findings and documented
+five additional unverified CVE candidates.
+
+2. PROJECT OBJECTIVES
+---------------------
+
+- Build an isolated cybersecurity home lab.
+- Perform network reconnaissance.
+- Identify exposed ports and services.
+- Research potential vulnerabilities.
+- Validate insecure service configurations.
+- Analyze network traffic.
+- Collect and verify technical evidence.
+- Recommend security improvements.
+
+3. LAB ENVIRONMENT
+------------------
+
+Host OS: Windows 11
+Virtualization: Oracle VirtualBox
+Testing System: Kali Linux
+Target System: Metasploitable 2
+Network Name: CyberLab
+Network Type: Internal Network
+Subnet: 192.168.50.0/24
+Kali IP: 192.168.50.10
+Target IP: 192.168.50.20
+
+4. TOOLS AND TECHNOLOGIES
+-------------------------
+
+Nmap
+SearchSploit
+Wireshark
+Tcpdump
+cURL
+SSH
+Linux CLI
+SHA-256
+Markdown
+SVG
+Mermaid
+
+5. ASSESSMENT METHODOLOGY
+-------------------------
+
+Phase 1: Virtual lab configuration
+Phase 2: Network connectivity verification
+Phase 3: Host discovery
+Phase 4: TCP port scanning
+Phase 5: Service version detection
+Phase 6: Operating system detection
+Phase 7: Vulnerability research
+Phase 8: Controlled security validation
+Phase 9: Network packet analysis
+Phase 10: Evidence integrity verification
+Phase 11: Technical reporting
+
+6. NETWORK RECONNAISSANCE RESULTS
+---------------------------------
+
+Hosts discovered: 2
+TCP ports assessed: 65535
+Open TCP ports: 30
+Closed TCP ports: 65505
+Detected OS family: Linux 2.6.x
+
+Selected services identified:
+
+Port 21: vsftpd 2.3.4
+Port 22: OpenSSH 4.7p1
+Port 23: Telnet
+Port 25: Postfix SMTP
+Port 53: ISC BIND
+Port 80: Apache HTTP Server 2.2.8
+Port 139: NetBIOS
+Port 445: Samba
+Port 2121: ProFTPD 1.3.1
+Port 3306: MySQL
+Port 3632: distccd
+Port 5432: PostgreSQL
+Port 5900: VNC
+Port 8180: Apache Tomcat
+
+7. VALIDATED SECURITY FINDINGS
+-------------------------------
+
+VULN-001
+FTP anonymous login allowed
+Severity: High
+Status: Confirmed
+
+VULN-002
+FTP plaintext communication
+Severity: High
+Status: Confirmed
+
+VULN-003
+SMB message signing disabled
+Severity: High
+Status: Confirmed
+
+VULN-004
+SSH legacy key exchange algorithms
+Severity: Medium
+Status: Confirmed
+
+VULN-005
+SSH weak encryption algorithms
+Severity: Medium
+Status: Confirmed
+
+VULN-006
+SSH legacy host key algorithms
+Severity: Medium
+Status: Confirmed
+
+VULN-012
+Legacy SMBv1 protocol support
+Severity: High
+Status: Confirmed
+
+8. UNVERIFIED CVE CANDIDATES
+----------------------------
+
+CVE-2011-2523: Potential vsftpd backdoor
+CVE-2007-2447: Potential Samba command injection
+CVE-2018-15473: Potential SSH username enumeration
+CVE-2017-7668: Potential Apache HTTP parsing issue
+CVE-2004-2687: Potential distccd command execution
+
+These are preliminary research candidates.
+Applicability and exploitability were not verified.
+They must not be treated as confirmed vulnerabilities.
+
+9. CONTROLLED SECURITY TESTING
+-------------------------------
+
+FTP:
+Anonymous authentication was successfully validated.
+Synthetic FTP credentials were observed in plaintext
+network traffic.
+
+SMB:
+Legacy SMBv1 support and disabled message signing
+were confirmed through security enumeration.
+
+SSH:
+Legacy key exchange, encryption, host key and MAC
+algorithms were identified.
+
+10. PACKET ANALYSIS
+-------------------
+
+Capture Tool: Tcpdump
+Analysis Tools: Tcpdump and Wireshark
+Protocol: FTP
+Packets Captured: 103
+Packets Dropped: 0
+
+Synthetic test credentials were used to demonstrate
+the security risks of plaintext FTP communication.
+
+11. EVIDENCE INTEGRITY
+----------------------
+
+Evidence files collected: 7
+Integrity algorithm: SHA-256
+Successful integrity checks: 7/7
+
+Supporting evidence includes scan results, packet
+captures, validation logs and a saved screenshot file.
+
+12. FINAL RISK SUMMARY
+----------------------
+
+Confirmed findings: 7
+Unverified CVE candidates: 5
+Total register entries: 12
+
+Confirmed findings by preliminary severity:
+
+Critical: 0
+High: 4
+Medium: 3
+Low: 0
+
+Unverified candidates by preliminary severity:
+
+Critical: 2
+High: 1
+Medium: 2
+Low: 0
+
+Combined register distribution:
+
+Critical: 2
+High: 5
+Medium: 5
+Low: 0
+
+Overall preliminary target risk: HIGH
+
+Severity ratings are qualitative assessments.
+Formal CVSS scoring was not performed.
+
+13. REMEDIATION RECOMMENDATIONS
+-------------------------------
+
+- Disable unnecessary anonymous FTP access.
+- Replace plaintext FTP with SFTP or FTPS.
+- Disable legacy SMBv1 protocol support.
+- Require SMB message signing.
+- Disable weak SSH encryption algorithms.
+- Disable outdated SSH key exchange algorithms.
+- Replace legacy SSH host key algorithms.
+- Upgrade outdated software packages.
+- Disable unnecessary network services.
+- Implement appropriate firewall rules.
+- Maintain network segmentation.
+- Monitor and review security logs.
+
+14. SKILLS DEMONSTRATED
+-----------------------
+
+Network Security
+Vulnerability Assessment
+Network Reconnaissance
+TCP/IP Networking
+Service Enumeration
+Linux Administration
+Packet Capture and Analysis
+Security Configuration Assessment
+Evidence Integrity Verification
+Risk Assessment
+Technical Documentation
+
+15. PROJECT LIMITATIONS
+------------------------
+
+All testing was restricted to the isolated lab.
+No external systems were targeted.
+No destructive exploitation was performed.
+Five CVE candidates remain unverified.
+Remediation recommendations were not implemented.
+UDP services were not comprehensively assessed.
+The target remains intentionally vulnerable.
+
+16. ETHICAL AND LEGAL CONSIDERATIONS
+------------------------------------
+
+The assessment was conducted for educational
+purposes in an authorized virtual environment.
+
+Security testing must only be performed on systems
+owned by the tester or systems for which explicit
+authorization has been obtained.
+
+17. CONCLUSION
+--------------
+
+The Cybersecurity Home Lab project successfully
+demonstrated a structured security assessment workflow.
+
+Network reconnaissance, vulnerability research,
+controlled security testing, packet analysis and
+evidence integrity verification were completed.
+
+Seven security configuration findings were validated
+and appropriate remediation recommendations were
+documented.
+
+TECHNICAL ASSESSMENT STATUS: COMPLETED
+
+==================================================
+                  END OF REPORT
+==================================================

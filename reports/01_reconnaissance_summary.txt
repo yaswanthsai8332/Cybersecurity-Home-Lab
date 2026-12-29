@@ -1,0 +1,33 @@
+CYBERSECURITY HOME LAB PROJECT
+RECONNAISSANCE REPORT
+
+Date: 29 December 2026
+Tool: Nmap 7.95
+Environment: Oracle VirtualBox
+Network: CyberLab Internal Network
+Subnet: 192.168.50.0/24
+
+Testing Machine: Kali Linux
+IP Address: 192.168.50.10
+
+Target Machine: Metasploitable 2
+IP Address: 192.168.50.20
+
+RESULTS
+Active Hosts: 2
+TCP Ports Scanned: 65535
+Open TCP Ports: 30
+Closed TCP Ports: 65505
+Detected OS: Linux 2.6.X
+Actual Kernel: 2.6.24-16-server
+Network Distance: 1 hop
+
+PRELIMINARY FINDINGS
+Multiple outdated services and legacy protocols were identified.
+Further vulnerability assessment is required.
+
+SCOPE
+All scans were performed against authorized virtual machines within the isolated CyberLab network.
+
+STATUS
+Network reconnaissance completed successfully.

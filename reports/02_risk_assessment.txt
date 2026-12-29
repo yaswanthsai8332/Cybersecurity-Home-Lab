@@ -1,0 +1,44 @@
+CYBERSECURITY HOME LAB PROJECT
+RISK ASSESSMENT REPORT
+
+Date: 29 December 2026
+Target: Metasploitable 2
+Target IP: 192.168.50.20
+
+ASSESSMENT SUMMARY
+
+Total Findings and Candidates: 11
+Observed Weaknesses: 6
+Unverified CVE Candidates: 5
+
+PRELIMINARY SEVERITY DISTRIBUTION
+
+Critical: 2
+High: 4
+Medium: 5
+Low: 0
+
+POTENTIAL SECURITY IMPACT
+
+1. Unauthorized access to network resources.
+2. Exposure of unencrypted communications.
+3. Potential compromise of sensitive information.
+4. Potential unauthorized command execution.
+5. Weak cryptographic protection.
+6. Potential disruption of service availability.
+
+OVERALL TARGET RISK: HIGH (Preliminary)
+
+The target contains outdated software, insecure
+protocols and weak security configurations.
+
+ASSESSMENT LIMITATIONS
+
+CVE applicability has not been fully verified.
+Severity ratings are preliminary and are not
+formal CVSS scores.
+
+All testing is restricted to the authorized
+and isolated CyberLab virtual environment.
+
+STATUS: Risk assessment completed.

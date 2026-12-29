@@ -1,0 +1,481 @@
+11:54:42.363955 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [S], seq 4131059992, win 64240, options [mss 1460,sackOK,TS val 696448411 ecr 0,nop,wscale 9], length 0
+E..<..@.@.....2
+..2..r...:.....................
+)..........	
+11:54:42.365333 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [S.], seq 2748695293, ack 4131059993, win 5792, options [mss 1460,sackOK,TS val 239778 ecr 696448411,nop,wscale 6], length 0
+E..<..@.@.UM..2...2
+...r.....:......rn.........
+....).......
+11:54:42.365410 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [.], ack 1, win 126, options [nop,nop,TS val 696448412 ecr 239778], length 0
+E..4..@.@.....2
+..2..r...:.........~.......
+).......
+11:54:42.371067 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 1:21, ack 1, win 91, options [nop,nop,TS val 239779 ecr 696448412], length 20: FTP: 220 (vsFTPd 2.3.4)
+E..Hj\@.@.....2...2
+...r.....:.....[ZQ.....
+....)...220 (vsFTPd 2.3.4)
+
+11:54:42.371123 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [.], ack 21, win 126, options [nop,nop,TS val 696448418 ecr 239779], length 0
+E..4..@.@.....2
+..2..r...:.........~.......
+).......
+11:54:42.371334 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [P.], seq 1:17, ack 21, win 126, options [nop,nop,TS val 696448418 ecr 239779], length 16: FTP: USER anonymous
+E..D..@.@.....2
+..2..r...:.........~.......
+).......USER anonymous
+
+11:54:42.371848 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [.], ack 17, win 91, options [nop,nop,TS val 239779 ecr 696448418], length 0
+E..4j]@.@.....2...2
+...r.....:.)...[.R.....
+....)...
+11:54:42.373036 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 21:55, ack 17, win 91, options [nop,nop,TS val 239779 ecr 696448418], length 34: FTP: 331 Please specify the password.
+E..Vj^@.@.....2...2
+...r.....:.)...[p......
+....)...331 Please specify the password.
+
+11:54:42.373402 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [P.], seq 17:39, ack 55, win 126, options [nop,nop,TS val 696448420 ecr 239779], length 22: FTP: PASS lab@example.com
+E..J..@.@.....2
+..2..r...:.)...4...~.......
+).......PASS lab@example.com
+
+11:54:42.375641 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 55:78, ack 39, win 91, options [nop,nop,TS val 239779 ecr 696448420], length 23: FTP: 230 Login successful.
+E..Kj_@.@.....2...2
+...r...4.:.?...[.......
+....)...230 Login successful.
+
+11:54:42.375988 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [P.], seq 39:44, ack 78, win 126, options [nop,nop,TS val 696448423 ecr 239779], length 5: FTP: PWD
+E..9..@.@.....2
+..2..r...:.?...K...~.......
+).......PWD
+
+11:54:42.377074 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 78:87, ack 44, win 91, options [nop,nop,TS val 239779 ecr 696448423], length 9: FTP: 257 "/"
+E..=j`@.@.....2...2
+...r...K.:.D...[.V.....
+....)...257 "/"
+
+11:54:42.377451 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [P.], seq 44:50, ack 87, win 126, options [nop,nop,TS val 696448424 ecr 239779], length 6: FTP: EPSV
+E..:..@.@.....2
+..2..r...:.D...T...~.......
+).......EPSV
+
+11:54:42.378894 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 87:136, ack 50, win 91, options [nop,nop,TS val 239779 ecr 696448424], length 49: FTP: 229 Entering Extended Passive Mode (|||19048|).
+E..eja@.@.....2...2
+...r...T.:.J...[kV.....
+....)...229 Entering Extended Passive Mode (|||19048|).
+
+11:54:42.380921 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [P.], seq 50:58, ack 136, win 126, options [nop,nop,TS val 696448428 ecr 239779], length 8: FTP: TYPE A
+E..<..@.@.....2
+..2..r...:.J.......~.......
+).......TYPE A
+
+11:54:42.381947 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 136:166, ack 58, win 91, options [nop,nop,TS val 239780 ecr 696448428], length 30: FTP: 200 Switching to ASCII mode.
+E..Rjb@.@.....2...2
+...r.....:.R...[0......
+....)...200 Switching to ASCII mode.
+
+11:54:42.382333 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [P.], seq 58:64, ack 166, win 126, options [nop,nop,TS val 696448429 ecr 239780], length 6: FTP: LIST
+E..:..@.@.....2
+..2..r...:.R.......~.......
+).......LIST
+
+11:54:42.383869 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 166:205, ack 64, win 91, options [nop,nop,TS val 239780 ecr 696448429], length 39: FTP: 150 Here comes the directory listing.
+E..[jc@.@.....2...2
+...r.....:.X...[.9.....
+....)...150 Here comes the directory listing.
+
+11:54:42.386282 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 205:229, ack 64, win 91, options [nop,nop,TS val 239780 ecr 696448429], length 24: FTP: 226 Directory send OK.
+E..Ljd@.@.....2...2
+...r.....:.X...[.......
+....)...226 Directory send OK.
+
+11:54:42.386416 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [.], ack 229, win 126, options [nop,nop,TS val 696448433 ecr 239780], length 0
+E..4..@.@.....2
+..2..r...:.X.......~.......
+).......
+11:54:42.386677 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [P.], seq 64:70, ack 229, win 126, options [nop,nop,TS val 696448434 ecr 239780], length 6: FTP: QUIT
+E..:..@.@.....2
+..2..r...:.X.......~.......
+).......QUIT
+
+11:54:42.388052 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [P.], seq 229:243, ack 70, win 91, options [nop,nop,TS val 239780 ecr 696448434], length 14: FTP: 221 Goodbye.
+E..Bje@.@.....2...2
+...r.....:.^...[.N.....
+....)...221 Goodbye.
+
+11:54:42.388330 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [F.], seq 70, ack 243, win 126, options [nop,nop,TS val 696448435 ecr 239780], length 0
+E..4..@.@.....2
+..2..r...:.^.......~.......
+).......
+11:54:42.388656 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [F.], seq 243, ack 70, win 91, options [nop,nop,TS val 239780 ecr 696448434], length 0
+E..4jf@.@.....2...2
+...r.....:.^...[.-.....
+....)...
+11:54:42.388668 IP 192.168.50.10.47986 > 192.168.50.20.21: Flags [.], ack 244, win 126, options [nop,nop,TS val 696448436 ecr 239780], length 0
+E..4..@.@.....2
+..2..r...:._.......~.......
+).......
+11:54:42.390655 IP 192.168.50.20.21 > 192.168.50.10.47986: Flags [.], ack 71, win 91, options [nop,nop,TS val 239781 ecr 696448435], length 0
+E..4jg@.@.....2...2
+...r.....:._...[.*.....
+....)...
+11:54:56.518161 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [S], seq 1172130416, win 64240, options [mss 1460,sackOK,TS val 696462565 ecr 0,nop,wscale 9], length 0
+E..<v&@.@..&..2
+..2.....E.Jp...................
+).,........	
+11:54:56.519658 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [S.], seq 2992594061, ack 1172130417, win 5792, options [mss 1460,sackOK,TS val 241194 ecr 696462565,nop,wscale 6], length 0
+E..<..@.@.UM..2...2
+....._\.E.Jq.....`.........
+...*).,.....
+11:54:56.519691 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [.], ack 1, win 126, options [nop,nop,TS val 696462567 ecr 241194], length 0
+E..4v'@.@..-..2
+..2.....E.Jq._\....~.......
+).,....*
+11:54:56.524866 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 1:21, ack 1, win 91, options [nop,nop,TS val 241195 ecr 696462567], length 20: FTP: 220 (vsFTPd 2.3.4)
+E..H..@.@.b...2...2
+....._\.E.Jq...[.B.....
+...+).,.220 (vsFTPd 2.3.4)
+
+11:54:56.524884 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [.], ack 21, win 126, options [nop,nop,TS val 696462572 ecr 241195], length 0
+E..4v(@.@..,..2
+..2.....E.Jq._\....~.......
+).,....+
+11:54:56.525495 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [P.], seq 1:17, ack 21, win 126, options [nop,nop,TS val 696462572 ecr 241195], length 16: FTP: USER anonymous
+E..Dv)@.@.....2
+..2.....E.Jq._\....~.......
+).,....+USER anonymous
+
+11:54:56.526872 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [.], ack 17, win 91, options [nop,nop,TS val 241195 ecr 696462572], length 0
+E..4..@.@.b...2...2
+....._\.E.J....[
+E.....
+...+).,.
+11:54:56.527885 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 21:55, ack 17, win 91, options [nop,nop,TS val 241195 ecr 696462572], length 34: FTP: 331 Please specify the password.
+E..V..@.@.b...2...2
+....._\.E.J....[.......
+...+).,.331 Please specify the password.
+
+11:54:56.528153 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [P.], seq 17:39, ack 55, win 126, options [nop,nop,TS val 696462575 ecr 241195], length 22: FTP: PASS lab@example.com
+E..Jv*@.@.....2
+..2.....E.J.._\....~.......
+).,....+PASS lab@example.com
+
+11:54:56.530199 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 55:78, ack 39, win 91, options [nop,nop,TS val 241195 ecr 696462575], length 23: FTP: 230 Login successful.
+E..K..@.@.b...2...2
+....._\.E.J....[(r.....
+...+).,.230 Login successful.
+
+11:54:56.530393 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [P.], seq 39:44, ack 78, win 126, options [nop,nop,TS val 696462577 ecr 241195], length 5: FTP: PWD
+E..9v+@.@..$..2
+..2.....E.J.._\....~.......
+).,....+PWD
+
+11:54:56.532458 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 78:87, ack 44, win 91, options [nop,nop,TS val 241196 ecr 696462577], length 9: FTP: 257 "/"
+E..=..@.@.b...2...2
+....._\.E.J....[RH.....
+...,).,.257 "/"
+
+11:54:56.532829 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [P.], seq 44:50, ack 87, win 126, options [nop,nop,TS val 696462580 ecr 241196], length 6: FTP: EPSV
+E..:v,@.@.."..2
+..2.....E.J.._\....~.......
+).,....,EPSV
+
+11:54:56.534332 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 87:136, ack 50, win 91, options [nop,nop,TS val 241196 ecr 696462580], length 49: FTP: 229 Entering Extended Passive Mode (|||55672|).
+E..e..@.@.bz..2...2
+....._\.E.J....[.A.....
+...,).,.229 Entering Extended Passive Mode (|||55672|).
+
+11:54:56.536153 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [P.], seq 50:58, ack 136, win 126, options [nop,nop,TS val 696462583 ecr 241196], length 8: FTP: TYPE A
+E..<v-@.@.....2
+..2.....E.J.._]....~.......
+).,....,TYPE A
+
+11:54:56.537313 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 136:166, ack 58, win 91, options [nop,nop,TS val 241196 ecr 696462583], length 30: FTP: 200 Switching to ASCII mode.
+E..R..@.@.b...2...2
+....._].E.J....[.......
+...,).,.200 Switching to ASCII mode.
+
+11:54:56.537959 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [P.], seq 58:64, ack 166, win 126, options [nop,nop,TS val 696462585 ecr 241196], length 6: FTP: LIST
+E..:v.@.@.. ..2
+..2.....E.J.._]3...~.......
+).,....,LIST
+
+11:54:56.539292 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 166:205, ack 64, win 91, options [nop,nop,TS val 241196 ecr 696462585], length 39: FTP: 150 Here comes the directory listing.
+E..[..@.@.b...2...2
+....._]3E.J....[.).....
+...,).,.150 Here comes the directory listing.
+
+11:54:56.543357 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 205:229, ack 64, win 91, options [nop,nop,TS val 241197 ecr 696462585], length 24: FTP: 226 Directory send OK.
+E..L..@.@.b...2...2
+....._]ZE.J....[C......
+...-).,.226 Directory send OK.
+
+11:54:56.544257 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [.], ack 229, win 126, options [nop,nop,TS val 696462591 ecr 241196], length 0
+E..4v/@.@..%..2
+..2.....E.J.._]r...~.......
+).,....,
+11:54:56.544685 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [P.], seq 64:70, ack 229, win 126, options [nop,nop,TS val 696462592 ecr 241196], length 6: FTP: QUIT
+E..:v0@.@.....2
+..2.....E.J.._]r...~.......
+).-....,QUIT
+
+11:54:56.546188 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [P.], seq 229:243, ack 70, win 91, options [nop,nop,TS val 241197 ecr 696462592], length 14: FTP: 221 Goodbye.
+E..B..@.@.b...2...2
+....._]rE.J....[.<.....
+...-).-.221 Goodbye.
+
+11:54:56.546479 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [F.], seq 70, ack 243, win 126, options [nop,nop,TS val 696462593 ecr 241197], length 0
+E..4v1@.@..#..2
+..2.....E.J.._]....~.......
+).-....-
+11:54:56.546677 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [F.], seq 243, ack 70, win 91, options [nop,nop,TS val 241197 ecr 696462592], length 0
+E..4..@.@.b...2...2
+....._].E.J....[	......
+...-).-.
+11:54:56.546706 IP 192.168.50.10.58010 > 192.168.50.20.21: Flags [.], ack 244, win 126, options [nop,nop,TS val 696462594 ecr 241197], length 0
+E..4v2@.@.."..2
+..2.....E.J.._]....~.......
+).-....-
+11:54:56.548915 IP 192.168.50.20.21 > 192.168.50.10.58010: Flags [.], ack 71, win 91, options [nop,nop,TS val 241197 ecr 696462593], length 0
+E..4..@.@.b...2...2
+....._].E.J....[	......
+...-).-.
+11:55:34.332621 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [S], seq 2915944220, win 64240, options [mss 1460,sackOK,TS val 696500380 ecr 0,nop,wscale 9], length 0
+E..<.'@.@..%..2
+..2............................
+)..........	
+11:55:34.333917 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [S.], seq 3589598910, ack 2915944221, win 5792, options [mss 1460,sackOK,TS val 244978 ecr 696500380,nop,wscale 6], length 0
+E..<..@.@.UM..2...2
+...........................
+....).......
+11:55:34.333980 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [.], ack 1, win 126, options [nop,nop,TS val 696500381 ecr 244978], length 0
+E..4.(@.@..,..2
+..2................~.......
+).......
+11:55:34.337999 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 1:21, ack 1, win 91, options [nop,nop,TS val 244978 ecr 696500381], length 20: FTP: 220 (vsFTPd 2.3.4)
+E..HRM@.@.....2...2
+...............[.i.....
+....)...220 (vsFTPd 2.3.4)
+
+11:55:34.338214 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [.], ack 21, win 126, options [nop,nop,TS val 696500385 ecr 244978], length 0
+E..4.)@.@..+..2
+..2................~.......
+).......
+11:55:34.338353 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [P.], seq 1:17, ack 21, win 126, options [nop,nop,TS val 696500385 ecr 244978], length 16: FTP: USER anonymous
+E..D.*@.@.....2
+..2................~.......
+).......USER anonymous
+
+11:55:34.339643 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [.], ack 17, win 91, options [nop,nop,TS val 244978 ecr 696500385], length 0
+E..4RN@.@.....2...2
+...........-...[.l.....
+....)...
+11:55:34.340354 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 21:55, ack 17, win 91, options [nop,nop,TS val 244978 ecr 696500385], length 34: FTP: 331 Please specify the password.
+E..VRO@.@.....2...2
+...........-...[.!.....
+....)...331 Please specify the password.
+
+11:55:34.340722 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [P.], seq 17:39, ack 55, win 126, options [nop,nop,TS val 696500388 ecr 244978], length 22: FTP: PASS lab@example.com
+E..J.+@.@.....2
+..2........-.......~.......
+).......PASS lab@example.com
+
+11:55:34.343207 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 55:78, ack 39, win 91, options [nop,nop,TS val 244979 ecr 696500388], length 23: FTP: 230 Login successful.
+E..KRP@.@.....2...2
+...........C...[
+......
+....)...230 Login successful.
+
+11:55:34.343575 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [P.], seq 39:44, ack 78, win 126, options [nop,nop,TS val 696500391 ecr 244979], length 5: FTP: PWD
+E..9.,@.@..#..2
+..2........C.......~.......
+).......PWD
+
+11:55:34.344821 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 78:87, ack 44, win 91, options [nop,nop,TS val 244979 ecr 696500391], length 9: FTP: 257 "/"
+E..=RQ@.@.....2...2
+...........H...[4o.....
+....)...257 "/"
+
+11:55:34.345210 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [P.], seq 44:50, ack 87, win 126, options [nop,nop,TS val 696500392 ecr 244979], length 6: FTP: EPSV
+E..:.-@.@..!..2
+..2........H.......~.......
+).......EPSV
+
+11:55:34.346758 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 87:136, ack 50, win 91, options [nop,nop,TS val 244979 ecr 696500392], length 49: FTP: 229 Entering Extended Passive Mode (|||27232|).
+E..eRR@.@.....2...2
+...........N...[.q.....
+....)...229 Entering Extended Passive Mode (|||27232|).
+
+11:55:34.348805 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [P.], seq 50:58, ack 136, win 126, options [nop,nop,TS val 696500396 ecr 244979], length 8: FTP: TYPE A
+E..<..@.@.....2
+..2........N...F...~.......
+).......TYPE A
+
+11:55:34.349884 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 136:166, ack 58, win 91, options [nop,nop,TS val 244979 ecr 696500396], length 30: FTP: 200 Switching to ASCII mode.
+E..RRS@.@.....2...2
+.......F...V...[e$.....
+....)...200 Switching to ASCII mode.
+
+11:55:34.350267 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [P.], seq 58:64, ack 166, win 126, options [nop,nop,TS val 696500397 ecr 244979], length 6: FTP: LIST
+E..:./@.@.....2
+..2........V...d...~.......
+).......LIST
+
+11:55:34.351778 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 166:205, ack 64, win 91, options [nop,nop,TS val 244979 ecr 696500397], length 39: FTP: 150 Here comes the directory listing.
+E..[RT@.@.....2...2
+.......d...\...[.R.....
+....)...150 Here comes the directory listing.
+
+11:55:34.355349 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 205:229, ack 64, win 91, options [nop,nop,TS val 244980 ecr 696500397], length 24: FTP: 226 Directory send OK.
+E..LRU@.@.....2...2
+...........\...[%......
+....)...226 Directory send OK.
+
+11:55:34.355584 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [.], ack 229, win 126, options [nop,nop,TS val 696500403 ecr 244979], length 0
+E..4.0@.@..$..2
+..2........\.......~.......
+).......
+11:55:34.356018 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [P.], seq 64:70, ack 229, win 126, options [nop,nop,TS val 696500403 ecr 244979], length 6: FTP: QUIT
+E..:.1@.@.....2
+..2........\.......~.......
+).......QUIT
+
+11:55:34.357368 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [P.], seq 229:243, ack 70, win 91, options [nop,nop,TS val 244980 ecr 696500403], length 14: FTP: 221 Goodbye.
+E..BRV@.@.....2...2
+...........b...[.e.....
+....)...221 Goodbye.
+
+11:55:34.357688 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [F.], seq 70, ack 243, win 126, options [nop,nop,TS val 696500405 ecr 244980], length 0
+E..4.2@.@.."..2
+..2........b.......~.......
+).......
+11:55:34.358032 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [F.], seq 243, ack 70, win 91, options [nop,nop,TS val 244980 ecr 696500403], length 0
+E..4RW@.@.....2...2
+...........b...[.D.....
+....)...
+11:55:34.358043 IP 192.168.50.10.50066 > 192.168.50.20.21: Flags [.], ack 244, win 126, options [nop,nop,TS val 696500405 ecr 244980], length 0
+E..4.3@.@..!..2
+..2........c.......~.......
+).......
+11:55:34.358560 IP 192.168.50.20.21 > 192.168.50.10.50066: Flags [.], ack 71, win 91, options [nop,nop,TS val 244980 ecr 696500405], length 0
+E..4RX@.@.....2...2
+...........c...[.A.....
+....)...
+11:56:26.903988 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [S], seq 3294930880, win 64240, options [mss 1460,sackOK,TS val 696552951 ecr 0,nop,wscale 9], length 0
+E..<gB@.@..
+..2
+..2..X...d.....................
+)..........	
+11:56:26.905330 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [S.], seq 114468572, ack 3294930881, win 5792, options [mss 1460,sackOK,TS val 250237 ecr 696552951,nop,wscale 6], length 0
+E..<..@.@.UM..2...2
+...X.....d......'..........
+...}).......
+11:56:26.905438 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [.], ack 1, win 126, options [nop,nop,TS val 696552952 ecr 250237], length 0
+E..4gC@.@.....2
+..2..X...d.........~.......
+)......}
+11:56:26.909943 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 1:21, ack 1, win 91, options [nop,nop,TS val 250238 ecr 696552952], length 20: FTP: 220 (vsFTPd 2.3.4)
+E..Hw.@.@.....2...2
+...X.....d.....[.......
+...~)...220 (vsFTPd 2.3.4)
+
+11:56:26.910020 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [.], ack 21, win 126, options [nop,nop,TS val 696552957 ecr 250238], length 0
+E..4gD@.@.....2
+..2..X...d.........~.......
+)......~
+11:56:26.910340 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [P.], seq 1:17, ack 21, win 126, options [nop,nop,TS val 696552957 ecr 250238], length 16: FTP: USER anonymous
+E..DgE@.@.....2
+..2..X...d.........~.......
+)......~USER anonymous
+
+11:56:26.910888 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [.], ack 17, win 91, options [nop,nop,TS val 250238 ecr 696552957], length 0
+E..4w.@.@.....2...2
+...X.....d.....[l......
+...~)...
+11:56:26.912114 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 21:55, ack 17, win 91, options [nop,nop,TS val 250238 ecr 696552957], length 34: FTP: 331 Please specify the password.
+E..Vw.@.@.....2...2
+...X.....d.....[%=.....
+...~)...331 Please specify the password.
+
+11:56:26.912897 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [P.], seq 17:39, ack 55, win 126, options [nop,nop,TS val 696552960 ecr 250238], length 22: FTP: PASS lab@example.com
+E..JgF@.@.....2
+..2..X...d.........~.......
+)......~PASS lab@example.com
+
+11:56:26.915142 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 55:78, ack 39, win 91, options [nop,nop,TS val 250238 ecr 696552960], length 23: FTP: 230 Login successful.
+E..Kw.@.@.....2...2
+...X.....d.....[.......
+...~)...230 Login successful.
+
+11:56:26.916106 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [P.], seq 39:44, ack 78, win 126, options [nop,nop,TS val 696552963 ecr 250238], length 5: FTP: PWD
+E..9gG@.@.....2
+..2..X...d.....*...~.......
+)......~PWD
+
+11:56:26.917361 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 78:87, ack 44, win 91, options [nop,nop,TS val 250239 ecr 696552963], length 9: FTP: 257 "/"
+E..=w.@.@.....2...2
+...X...*.d.....[.......
+....)...257 "/"
+
+11:56:26.918258 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [P.], seq 44:50, ack 87, win 126, options [nop,nop,TS val 696552965 ecr 250239], length 6: FTP: EPSV
+E..:gH@.@.....2
+..2..X...d.....3...~.......
+).......EPSV
+
+11:56:26.920070 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 87:136, ack 50, win 91, options [nop,nop,TS val 250239 ecr 696552965], length 49: FTP: 229 Entering Extended Passive Mode (|||43204|).
+E..ew.@.@..{..2...2
+...X...3.d.....[*......
+....)...229 Entering Extended Passive Mode (|||43204|).
+
+11:56:26.922981 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [P.], seq 50:58, ack 136, win 126, options [nop,nop,TS val 696552970 ecr 250239], length 8: FTP: TYPE A
+E..<gI@.@.....2
+..2..X...d.....d...~.......
+)..
+....TYPE A
+
+11:56:26.924433 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 136:166, ack 58, win 91, options [nop,nop,TS val 250239 ecr 696552970], length 30: FTP: 200 Switching to ASCII mode.
+E..Rw.@.@.....2...2
+...X...d.d.....[.=.....
+....)..
+200 Switching to ASCII mode.
+
+11:56:26.925062 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [P.], seq 58:64, ack 166, win 126, options [nop,nop,TS val 696552972 ecr 250239], length 6: FTP: LIST
+E..:gJ@.@.....2
+..2..X...d.........~.......
+).......LIST
+
+11:56:26.926576 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 166:205, ack 64, win 91, options [nop,nop,TS val 250240 ecr 696552972], length 39: FTP: 150 Here comes the directory listing.
+E..[w.@.@.....2...2
+...X.....d.....[Vj.....
+....)...150 Here comes the directory listing.
+
+11:56:26.929617 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 205:229, ack 64, win 91, options [nop,nop,TS val 250240 ecr 696552972], length 24: FTP: 226 Directory send OK.
+E..Lw.@.@.....2...2
+...X.....d.....[.......
+....)...226 Directory send OK.
+
+11:56:26.930031 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [.], ack 229, win 126, options [nop,nop,TS val 696552977 ecr 250240], length 0
+E..4gK@.@..	..2
+..2..X...d.........~.......
+).......
+11:56:26.932319 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [P.], seq 64:70, ack 229, win 126, options [nop,nop,TS val 696552979 ecr 250240], length 6: FTP: QUIT
+E..:gL@.@.....2
+..2..X...d.........~.......
+).......QUIT
+
+11:56:26.933978 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [P.], seq 229:243, ack 70, win 91, options [nop,nop,TS val 250240 ecr 696552979], length 14: FTP: 221 Goodbye.
+E..Bw.@.@.....2...2
+...X.....d.....[|}.....
+....)...221 Goodbye.
+
+11:56:26.933979 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [F.], seq 243, ack 70, win 91, options [nop,nop,TS val 250240 ecr 696552979], length 0
+E..4w.@.@.....2...2
+...X.....d.....[k\.....
+....)...
+11:56:26.934601 IP 192.168.50.10.33112 > 192.168.50.20.21: Flags [F.], seq 70, ack 244, win 126, options [nop,nop,TS val 696552982 ecr 250240], length 0
+E..4gM@.@.....2
+..2..X...d.........~.......
+).......
+11:56:26.936063 IP 192.168.50.20.21 > 192.168.50.10.33112: Flags [.], ack 71, win 91, options [nop,nop,TS val 250241 ecr 696552982], length 0
+E..4w.@.@.....2...2
+...X.....d.....[kW.....
+....)...

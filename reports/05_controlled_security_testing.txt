@@ -1,0 +1,108 @@
+CYBERSECURITY HOME LAB PROJECT
+CONTROLLED SECURITY TESTING REPORT
+==================================
+
+1. PROJECT ENVIRONMENT
+----------------------
+Testing System: Kali Linux
+Target System: Metasploitable 2
+Virtualization: Oracle VirtualBox
+Network: CyberLab Internal Network
+Testing IP: 192.168.50.10
+Target IP: 192.168.50.20
+Subnet: 192.168.50.0/24
+
+2. OBJECTIVE
+------------
+Validate identified security weaknesses through
+controlled and non-destructive security testing.
+
+3. TOOLS USED
+-------------
+Nmap
+cURL
+Tcpdump
+Wireshark
+SHA-256 checksum utility
+
+4. TESTING RESULTS
+------------------
+
+FTP SECURITY TESTING
+Port: 21
+Anonymous FTP access: Confirmed
+Plaintext credential transmission: Confirmed
+Packets captured: 103
+Packets dropped: 0
+
+SMB SECURITY TESTING
+Ports: 139 and 445
+SMBv1 protocol support: Confirmed
+Message signing disabled: Confirmed
+Guest account used during enumeration.
+
+SSH SECURITY TESTING
+Port: 22
+Legacy key exchange algorithms: Confirmed
+Weak encryption algorithms: Confirmed
+Legacy host key algorithms: Confirmed
+Legacy MAC algorithms: Observed
+DSA host key: 1024-bit
+RSA host key: 2048-bit
+
+5. VALIDATED FINDINGS
+---------------------
+Total findings: 7
+Critical: 0
+High: 4
+Medium: 3
+Low: 0
+
+Severity ratings are preliminary.
+Formal CVSS scoring was not performed.
+
+6. EVIDENCE COLLECTION
+----------------------
+Seven testing evidence files collected.
+SHA-256 checksums generated.
+All seven evidence integrity checks passed.
+Wireshark screenshot file saved.
+Validated findings report created.
+
+7. REMEDIATION RECOMMENDATIONS
+------------------------------
+Disable unnecessary anonymous FTP access.
+Replace plaintext FTP with SFTP or FTPS.
+Disable legacy SMBv1 support.
+Require SMB message signing.
+Disable weak SSH encryption algorithms.
+Disable legacy SSH key exchange algorithms.
+Replace legacy SSH host key algorithms.
+Update outdated software packages.
+Maintain network segmentation.
+Monitor and review security logs.
+
+8. TESTING LIMITATIONS
+----------------------
+Testing was restricted to the isolated lab.
+No external systems were targeted.
+No destructive exploitation was performed.
+Previously identified CVE candidates remain unverified.
+Remediation recommendations were not implemented.
+The target remains intentionally vulnerable.
+
+9. CONCLUSION
+-------------
+Controlled security testing successfully validated
+seven security configuration findings across FTP,
+SMB and SSH services.
+
+Evidence was collected, documented and verified
+using SHA-256 integrity checks.
+
+The project demonstrates practical skills in
+network reconnaissance, vulnerability assessment,
+packet analysis, security configuration validation,
+evidence management and technical reporting.
+
+TESTING STATUS: COMPLETED
