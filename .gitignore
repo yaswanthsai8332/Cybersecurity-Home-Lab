@@ -1,0 +1,32 @@
+# Temporary files
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+*.ovpn
+id_rsa
+id_ed25519
+*history*
+
+# Virtual machine files
+*.vdi
+*.vmdk
+*.vbox
+*.ova
+*.ovf
+*.iso
+
+# Raw packet captures
+*.pcap
+*.pcapng
+
+# Operating system files
+.DS_Store
+Thumbs.db
